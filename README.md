@@ -5,7 +5,6 @@
 **Automatically sync your LeetCode accepted solutions to GitHub**
 
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](.)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-green?style=for-the-badge)](manifest.json)
 
 </div>
@@ -96,12 +95,6 @@ leetpush/
 ## 🤝 Contributing
 
 Pull requests are welcome! If LeetCode updates their API or DOM and something breaks, please open an issue.
-
----
-
-## 📄 License
-
-MIT — use it, fork it, make it your own.
 
 ---
 
